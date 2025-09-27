@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+📸 Pixxel – AI Photo Editor
 
-## Getting Started
+Pixxel is a modern AI-powered photo editor built with Next.js 13, Convex, TailwindCSS, and ImageKit.
+It lets users upload images, create projects, and use AI features such as background removal, extension, and transformations.
 
-First, run the development server:
+✨ Features:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+🔑 Authentication (Clerk + Convex)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🗂️ Project Management with folder support
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+🖼️ Canvas Editor powered by Fabric.js
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🤖 AI Tools – extend, background remove, smart transformations
 
-## Learn More
+📤 Image Uploads with ImageKit CDN
 
-To learn more about Next.js, take a look at the following resources:
+🆓 Free & Pro Plans with usage limits
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+📊 Convex Database for real-time sync
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+🚀 Tech Stack
 
-## Deploy on Vercel
+Frontend: Next.js 13 (App Router), React, TailwindCSS, Shadcn UI
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Backend: Convex (serverless DB + functions)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Auth: Clerk
+
+Storage/CDN: ImageKit
+
+State & Hooks: React hooks, custom Convex hooks
+
+UI: Shadcn, Lucide Icons
+
+AI: Background removal, smart extend
+
+🧪 Features in Detail
+
+Project Management
+
+Create, delete, and edit projects
+
+Thumbnail + size display (width × height)
+
+Folders support
+
+Plan Management
+
+Free: 3 projects, 20 exports/month
+
+Pro: Unlimited
+
+AI Tools
+
+Background remover
+
+Extend canvas
+
+Apply ImageKit transformations
